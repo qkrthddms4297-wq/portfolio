@@ -597,6 +597,14 @@ a:hover .arrow--right { transform: translateX(3px); }
   .tl-row .tl-meta:last-child { display: none; }
 }
 
+/* Tablet portrait: stack cramped two-column sections */
+@media (min-width: 810px) and (max-width: 1023.98px) {
+  .pricing__grid, .collab { grid-template-columns: 1fr; gap: 56px; }
+  .pricing__aside { gap: 40px; }
+  .collab { padding: 80px 0; }
+  .collab__aside { position: relative; top: 0; }
+}
+
 @media (max-width: 809.98px) {
   :root { --gutter: 16px; --header-h: 68px; }
   .nav, .header .btn { display: none; }

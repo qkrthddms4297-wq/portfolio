@@ -447,7 +447,10 @@
     const info = [["Client", p.client], ["Year", p.year], ["Services", p.services], ["Industry", p.industry], ["Website", p.website]]
       .filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("");
     const sec = (t, v) => (v ? `<div class="pd__sec" data-reveal><h3>${t}</h3><p>${esc(v)}</p></div>` : "");
-    const gal = (p.gallery || []).map((g, i) => `<div class="media${i === 2 ? " wide" : ""}" data-reveal style="--d:${(i % 2) * 0.08}s"><img src="${esc(g)}" alt="" loading="lazy"></div>`).join("");
+    const gl = (p.gallery || []).length;
+    // 3번째 이미지는 가로로 넓게, 마지막 이미지가 한 칸에 혼자 남으면 그것도 넓게
+    const lastAlone = (gl + (gl > 2 ? 1 : 0)) % 2 === 1;
+    const gal = (p.gallery || []).map((g, i) => `<div class="media${i === 2 || (lastAlone && i === gl - 1) ? " wide" : ""}" data-reveal style="--d:${(i % 2) * 0.08}s"><img src="${esc(g)}" alt="" loading="lazy"></div>`).join("");
     root.innerHTML = `
       <aside class="pd__aside">
         <a href="projects.html" class="back-link">${ICON.arrowL}<span>All Projects</span></a>
