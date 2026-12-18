@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Noto+Serif+KR:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="projects">
+
+<main class="page">
+  <div class="container">
+    <section class="pj">
+      <aside class="pj__aside">
+        <h1 class="h-2" data-split data-intro-split>Projects I'm<br>proud of.</h1>
+        <p class="body" data-intro style="--d:.3s">브랜드, 커머스, 디지털 경험 전반의 작업들</p>
+        <div class="pj__cats" data-intro style="--d:.4s">
+          <h5>Categories</h5>
+          <div class="pj__cats-list"></div>
+        </div>
+      </aside>
+      <div class="pj__main">
+        <div class="pj__bar" data-intro style="--d:.3s">
+          <span class="pj__count"></span>
+          <div class="sort">
+            <button class="sort__btn">Sort by <span class="sort__label" style="color:var(--ink)">Latest</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor"><path d="M3 4.5l3 3 3-3"/></svg></button>
+            <div class="sort__menu">
+              <button data-sort="latest" class="is-active">Latest</button>
+              <button data-sort="oldest">Oldest</button>
+              <button data-sort="az">A – Z</button>
+            </div>
+          </div>
+        </div>
+        <div class="pj__grid"></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

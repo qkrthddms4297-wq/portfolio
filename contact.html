@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Noto+Serif+KR:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+
+<main class="page">
+  <div class="container">
+    <section class="ct">
+      <div>
+        <span class="eyebrow" data-intro>Get in touch</span>
+        <h1 class="h-1" data-split data-intro-split style="--d:.1s; margin-top:12px">다음 프로젝트에 대해<br>이야기해요</h1>
+        <p class="body" data-intro style="--d:.3s">브랜드, 웹사이트, 커머스 프로젝트나 포지션 제안이 있다면 간단히 남겨주세요. 빠르게 회신드리겠습니다.</p>
+        <!-- 폼 서비스(예: Formspree) 주소를 action 에 넣으면 실제 전송됩니다. 비워두면 메일 앱으로 열립니다. -->
+        <form class="form" action="" novalidate data-intro style="--d:.4s">
+          <div class="form__row">
+            <label class="field"><span class="sr-only">이름</span><input name="name" placeholder="이름" required></label>
+            <label class="field"><span class="sr-only">이메일</span><input name="email" type="email" placeholder="이메일" required></label>
+          </div>
+          <label class="field field--select"><span class="sr-only">문의 유형</span>
+            <select name="type" required>
+              <option value="" disabled selected hidden>문의 유형</option>
+              <option>포지션 제안</option><option>브랜드 디자인</option><option>패키지 디자인</option>
+              <option>상세페이지</option><option>자사몰 · 웹사이트</option><option>기타</option>
+            </select>
+          </label>
+          <label class="field field--select"><span class="sr-only">일정</span>
+            <select name="timeline">
+              <option value="" disabled selected hidden>희망 일정</option>
+              <option>1개월 이내</option><option>1~3개월</option><option>3개월 이후</option><option>미정</option>
+            </select>
+          </label>
+          <label class="field"><span class="sr-only">내용</span><textarea name="message" placeholder="프로젝트 내용을 알려주세요..." required></textarea></label>
+          <button type="submit" class="btn btn--accent btn--block" data-roll>Send message</button>
+          <p class="form__msg" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="media ct__img" data-intro style="--d:.2s; --iy:0px"><img src="assets/images/misc/contact.jpg" alt=""></div>
+    </section>
+  </div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

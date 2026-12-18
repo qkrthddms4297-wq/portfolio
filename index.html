@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Web Designer</title>
+  <meta name="description" content="6년차 웹디자이너 포트폴리오 — 패키지, 상세페이지, 광고배너, 자사몰, UI/UX, 브랜드 디자인">
+  <meta property="og:title" content="Portfolio — Web Designer">
+  <meta property="og:image" content="assets/images/misc/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Noto+Serif+KR:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+<main class="page">
+  <!-- ================= HERO + WORKS ================= -->
+  <div class="hero-works">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <span class="eyebrow eyebrow--dot" data-intro style="--d:.1s">Available for project</span>
+            <h1 class="h-display hero__title" data-split data-intro-split style="--d:.2s">6년차 디자이너, 브랜드와 커머스를 <em>선명하게</em> 디자인합니다.</h1>
+            <p class="lead hero__lead" data-intro style="--d:.4s">패키지부터 상세페이지, 광고배너, 자사몰, UI/UX, 브랜드까지. 팀을 이끌며 기획과 결과물의 완성도를 함께 책임집니다.</p>
+            <div class="hero__ctas" data-intro style="--d:.6s">
+              <a href="projects.html" class="btn btn--dark" data-roll data-arrow>View my work</a>
+              <a href="about.html" class="btn btn--line" data-roll>About me</a>
+            </div>
+          </div>
+          <div class="hero__visual">
+            <div class="media hero__img" data-intro style="--d:.3s; --iy:0px"><img src="assets/images/misc/hero.jpg" alt="프로필 이미지"></div>
+            <div class="avail-card" data-intro style="--d:.7s">
+              <span class="eyebrow eyebrow--dot eyebrow--live" style="font-size:12px">Available</span>
+              <p class="h-3">새로운 기회에 열려 있어요</p>
+              <ul>
+                <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13"/></svg>Team Lead · 6 years</li>
+                <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>24시간 내 회신</li>
+                <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><rect x="1.5" y="3.5" width="13" height="9" rx="1.5"/><path d="M2 4l6 4.5L14 4"/></svg>hello@yourname.com</li>
+              </ul>
+              <p class="sign">Signature</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="logos" data-intro style="--d:.8s">
+          <span class="logos__label">Trusted by brands</span>
+          <div class="marquee"><div class="marquee__track"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="works tabbed" id="works">
+      <span class="tab tab--top"><svg viewBox="0 0 260 48" preserveAspectRatio="none"><path d="M0 48V0h150c40 0 52 48 110 48z"/></svg></span>
+      <div class="container">
+        <div class="works__head">
+          <div>
+            <span class="eyebrow eyebrow--rule-right" data-reveal>Works</span>
+            <h2 class="h-1" data-split>결과로 증명하는<br>디자인 작업들</h2>
+          </div>
+          <p class="lead" data-reveal style="--d:.15s">전략과 비주얼, 그리고 실행까지. 매출과 브랜드 경험에 실제로 영향을 준 프로젝트를 소개합니다.</p>
+        </div>
+        <div class="work-list"><!-- js/data.js 의 featured 프로젝트로 채워집니다 --></div>
+      </div>
+      <span class="tab tab--bottom"><svg viewBox="0 0 260 48" preserveAspectRatio="none"><path d="M260 0v48H110C70 48 58 0 0 0z"/></svg></span>
+    </section>
+  </div>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services">
+    <div class="container services__grid">
+      <div class="services__aside">
+        <span class="eyebrow eyebrow--rule-below" data-reveal>Services</span>
+        <h2 class="h-1" data-split style="margin-top:16px"><span class="accent">What I do</span> 브랜드와 커머스의 모든 접점</h2>
+        <p class="body" data-reveal style="--d:.1s">브랜드의 첫인상부터 구매 결정의 순간까지, 각 접점에 맞는 디자인으로 명확하고 일관된 경험을 만듭니다.</p>
+        <div class="media services__img" data-reveal="scale" style="--d:.2s"><img src="assets/images/misc/services.jpg" alt=""></div>
+      </div>
+      <ul class="services__list">
+        <li class="service" data-reveal><span class="service__num">01</span><div><h3 class="service__title">패키지 디자인</h3><p class="service__desc">제품의 성격과 소재감을 담아, 진열대와 언박싱에서 먼저 선택받는 패키지를 만듭니다.</p><ul class="tags"><li>패키지 구조</li><li>라벨 · 인쇄</li><li>시리즈 확장</li></ul></div></li>
+        <li class="service" data-reveal><span class="service__num">02</span><div><h3 class="service__title">상세페이지</h3><p class="service__desc">제품의 핵심 메시지를 스토리로 설계해 체류 시간과 구매 전환을 높입니다.</p><ul class="tags"><li>소구점 기획</li><li>카피 구성</li><li>촬영 디렉팅</li></ul></div></li>
+        <li class="service" data-reveal><span class="service__num">03</span><div><h3 class="service__title">광고 배너</h3><p class="service__desc">채널과 지면별 특성에 맞춘 크리에이티브로 클릭과 성과를 만듭니다.</p><ul class="tags"><li>캠페인 KV</li><li>퍼포먼스 소재</li><li>A/B 테스트</li></ul></div></li>
+        <li class="service" data-reveal><span class="service__num">04</span><div><h3 class="service__title">자사몰 구축</h3><p class="service__desc">브랜드 톤을 지키면서 운영과 전환에 강한 자사몰 구조와 UI를 설계합니다.</p><ul class="tags"><li>IA 설계</li><li>UI 디자인</li><li>운영 가이드</li></ul></div></li>
+        <li class="service" data-reveal><span class="service__num">05</span><div><h3 class="service__title">UI/UX 디자인</h3><p class="service__desc">사용자 흐름을 단순하게 정리하고, 확장 가능한 디자인 시스템을 구축합니다.</p><ul class="tags"><li>UX 리서치</li><li>와이어프레임</li><li>디자인 시스템</li></ul></div></li>
+        <li class="service" data-reveal><span class="service__num">06</span><div><h3 class="service__title">브랜드 디자인</h3><p class="service__desc">브랜드 전략을 시각 언어로 옮겨 모든 접점에서 일관된 인상을 남깁니다.</p><ul class="tags"><li>브랜드 전략</li><li>로고 시스템</li><li>BI 가이드</li></ul></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about">
+    <div class="container">
+      <div class="label-rule" data-reveal>About me</div>
+      <div class="about__grid">
+        <div class="media about__img" data-reveal="scale"><img src="assets/images/misc/about.jpg" alt=""></div>
+        <div>
+          <p class="about__sub" data-reveal>About Me</p>
+          <h2 class="h-1" data-split>디테일까지 책임지는<br>디자인 리더</h2>
+          <div class="about__rule" data-reveal></div>
+          <p class="body" data-reveal>6년 동안 패키지, 상세페이지, 광고, 자사몰, UI/UX, 브랜드까지 다양한 영역을 경험했고, 현재는 디자인 팀장으로서 팀의 방향과 결과물의 퀄리티를 함께 이끌고 있습니다.</p>
+          <div class="stats" data-reveal>
+            <div><p class="stat__num" data-count="6" data-suffix="+">0+</p><p class="stat__label">Years of experience</p></div>
+            <div><p class="stat__num" data-count="120" data-suffix="+">0+</p><p class="stat__label">Projects completed</p></div>
+            <div><p class="stat__num" data-count="30" data-suffix="+">0+</p><p class="stat__label">Brands worked with</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SHOWCASE (3D) ================= -->
+  <section class="showcase">
+    <div class="showcase__stage">
+      <div class="showcase__words" aria-hidden="true"><span class="w1">VISUAL</span><span class="w2">STORIES</span></div>
+      <p class="showcase__caption">브랜드, 커머스, 디지털 경험을 아우르는 작업들을 한눈에 모았습니다.</p>
+      <div class="container">
+        <div class="showcase__grid">
+          <div class="showcase__card"><img src="assets/images/showcase/show-01.jpg" alt=""></div>
+          <div class="showcase__card"><img src="assets/images/showcase/show-02.jpg" alt=""></div>
+          <div class="showcase__card"><img src="assets/images/showcase/show-03.jpg" alt=""></div>
+          <div class="showcase__card"><img src="assets/images/showcase/show-04.jpg" alt=""></div>
+          <div class="showcase__card"><img src="assets/images/showcase/show-05.jpg" alt=""></div>
+          <div class="showcase__card"><img src="assets/images/showcase/show-06.jpg" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STEPS (sticky progress) ================= -->
+  <section class="steps">
+    <div class="steps__stage">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <span class="eyebrow eyebrow--rule-below" data-reveal>My approach</span>
+            <h2 class="h-1" data-split style="margin-top:16px">아이디어에서 결과까지,<br>명확한 프로세스.</h2>
+          </div>
+          <p class="lead" data-reveal style="--d:.1s">팀과 함께 움직이는 구조화된 프로세스로 모든 단계를 의도 있게, 모든 디테일을 의미 있게 만듭니다.</p>
+        </div>
+        <div class="steps__row">
+          <div class="step"><p class="step__num">01</p><h3 class="step__title">Discover</h3><p class="step__desc">목표, 타깃, 시장과 경쟁사를 파악하고 프로젝트의 방향을 정의합니다.</p></div>
+          <div class="step"><p class="step__num">02</p><h3 class="step__title">Define</h3><p class="step__desc">전략과 구조, 비주얼 방향을 정리해 팀과 클라이언트의 기준을 맞춥니다.</p></div>
+          <div class="step"><p class="step__num">03</p><h3 class="step__title">Create</h3><p class="step__desc">방향을 실제 디자인으로 구현하고, 리뷰를 통해 완성도를 끌어올립니다.</p></div>
+          <div class="step"><p class="step__num">04</p><h3 class="step__title">Deliver</h3><p class="step__desc">디테일을 다듬고 운영 가이드까지 정리해 바로 쓸 수 있는 결과물로 전달합니다.</p></div>
+        </div>
+        <div class="steps__track"><span class="steps__fill"></span></div>
+        <div class="steps__imgs">
+          <div class="media"><img src="assets/images/steps/step-01.jpg" alt=""></div>
+          <div class="media"><img src="assets/images/steps/step-02.jpg" alt=""></div>
+          <div class="media"><img src="assets/images/steps/step-03.jpg" alt=""></div>
+          <div class="media"><img src="assets/images/steps/step-04.jpg" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="split-head">
+        <div>
+          <span class="eyebrow eyebrow--rule-below" data-reveal>Kind words</span>
+          <h2 class="h-1" data-split style="margin-top:16px"><span class="accent">함께한 사람들이</span> 말하는 저는.</h2>
+        </div>
+        <p class="lead" data-reveal style="--d:.1s">신뢰와 명확한 커뮤니케이션, 그리고 결과로 말하는 작업을 통해 오래가는 관계를 만듭니다.</p>
+      </div>
+      <div class="t-grid">
+        <div class="t-photo" data-reveal>
+          <div class="media"><img src="assets/images/misc/testimonial.jpg" alt=""></div>
+          <div class="t-card">
+            <div class="stars">★★★★★</div>
+            <p class="t-quote">추천사 내용을 입력하세요. 함께 일했던 동료나 클라이언트의 한 줄 평이 들어갑니다.</p>
+            <div class="t-person"><div class="media"><img src="assets/images/people/person-01.jpg" alt=""></div><div><b>이름</b><span>직함, 회사</span></div></div>
+          </div>
+        </div>
+        <div class="t-center" data-reveal style="--d:.1s">
+          <div class="qmark">“</div>
+          <p class="t-quote">프로세스가 명확하고 커뮤니케이션이 매끄러웠습니다. 결과물이 브랜드 방향과 완벽하게 맞아떨어졌어요.</p>
+          <div class="t-person"><div class="media"><img src="assets/images/people/person-02.jpg" alt=""></div><div><b>이름</b><span>직함, 회사</span></div></div>
+        </div>
+        <div class="t-box" data-reveal style="--d:.2s">
+          <div class="t-item">
+            <p class="t-quote">처음부터 끝까지 디테일 하나하나에 의도가 담겨 있었습니다. 팀을 이끄는 리더십도 인상적이었어요.</p>
+            <div class="t-person" style="margin-top:20px"><div class="media"><img src="assets/images/people/person-03.jpg" alt=""></div><div><b>이름</b><span>회사</span></div><a class="see" href="#">See more →</a></div>
+          </div>
+          <div class="t-item">
+            <p class="t-quote">기획 단계부터 함께 고민해 주어 결과물의 완성도가 크게 달라졌습니다. 다시 함께하고 싶은 디자이너입니다.</p>
+            <div class="t-person" style="margin-top:20px"><div class="media"><img src="assets/images/people/person-04.jpg" alt=""></div><div><b>이름</b><span>회사</span></div><a class="see" href="#">See more →</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ROLES (pricing layout) ================= -->
+  <section class="dark tabbed">
+    <span class="tab tab--top"><svg viewBox="0 0 260 48" preserveAspectRatio="none"><path d="M0 48V0h150c40 0 52 48 110 48z"/></svg></span>
+    <div class="container pricing">
+      <div class="pricing__grid">
+        <div class="pricing__aside">
+          <div>
+            <span class="eyebrow" data-reveal>Role</span>
+            <h2 class="h-1" data-split>제가 맡아온<br>역할과 범위.</h2>
+            <p class="body" data-reveal>실무 디자이너이자 팀장으로서, 직접 만드는 일과 팀이 잘 만들도록 돕는 일을 함께 해왔습니다.</p>
+          </div>
+          <div class="pricing__custom" data-reveal>
+            <h3 class="h-3">함께 일하고 싶으신가요?</h3>
+            <p>포지션 제안이나 협업 문의는 언제든 환영합니다. 이력서와 상세 포트폴리오를 보내드릴게요.</p>
+            <a href="contact.html" class="link-arrow roll-host"><span class="roll"><span>Request a resume</span><span aria-hidden="true">Request a resume</span></span><svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <div class="plan" data-reveal>
+            <span class="plan__num">01</span>
+            <div><h3 class="plan__name">Team Lead</h3><p class="plan__sub">디자인 팀 리딩과 프로젝트 총괄</p></div>
+            <p class="plan__price">2<small>Years</small></p>
+            <ul class="plan__list">
+              <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="7" cy="7" r="6"/><path d="M4.5 7.2l1.7 1.7 3.4-3.6"/></svg>팀 일정 · 리소스 관리</li>
+              <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="7" cy="7" r="6"/><path d="M4.5 7.2l1.7 1.7 3.4-3.6"/></svg>디자인 리뷰 · 퀄리티 관리</li>
+              <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="7" cy="7" r="6"/><path d="M4.5 7.2l1.7 1.7 3.4-3.6"/></svg>유관 부서 커뮤니케이션</li>
+              <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="7" cy="7" r="6"/><path d="M4.5 7.2l1.7 1.7 3.4-3.6"/></svg>디자인 가이드 · 프로세스 수립</li>
+              <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="7" cy="7" r="6"/><path d="M4.5 7.2l1.7 1.7 3.4-3.6"/></svg>팀원 온보딩 · 피드백</li>
+            </ul>
+            <a href="contact.html" class="btn btn--ghost-dark plan__cta" data-roll data-arrow>Contact me</a>
+          </div>
+          <div class="plan" data-reveal>
+            <span class="plan__num">02</span>
+            <div><h3 class="plan__name">Designer</h3><p class="plan__sub">브랜드 · 커머스 전반의 실무 디자인</p></div>
+            <p class="plan__price">6<small>Years</small></p>
+            <ul class="plan__list">
+              <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="7" cy="7" r="6"/><path d="M4.5 7.2l1.7 1.7 3.4-3.6"/></svg>패키지 · 브랜드 디자인</li>
+              <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="7" cy="7" r="6"/><path d="M4.5 7.2l1.7 1.7 3.4-3.6"/></svg>상세페이지 기획 · 디자인</li>
+              <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="7" cy="7" r="6"/><path d="M4.5 7.2l1.7 1.7 3.4-3.6"/></svg>광고 배너 · 캠페인 KV</li>
+              <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="7" cy="7" r="6"/><path d="M4.5 7.2l1.7 1.7 3.4-3.6"/></svg>자사몰 · UI/UX 디자인</li>
+              <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="7" cy="7" r="6"/><path d="M4.5 7.2l1.7 1.7 3.4-3.6"/></svg>Figma · Adobe CC</li>
+            </ul>
+            <a href="projects.html" class="btn btn--ghost-dark plan__cta" data-roll data-arrow>View projects</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <span class="tab tab--bottom"><svg viewBox="0 0 260 48" preserveAspectRatio="none"><path d="M260 0v48H110C70 48 58 0 0 0z"/></svg></span>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="faq">
+    <div class="container">
+      <div class="faq__head">
+        <h2 class="h-2" data-split>Explore FAQs</h2>
+        <p data-reveal>업무 방식, 협업, 툴, 커리어에 대해 자주 받는 질문들</p>
+      </div>
+      <div class="faq__cols">
+        <div class="faq__col">
+          <div class="acc" data-reveal><button class="acc__q">주로 어떤 디자인을 담당하나요?<span class="acc__icon"></span></button><div class="acc__a"><p>답변을 입력하세요. 패키지, 상세페이지, 광고배너, 자사몰, UI/UX, 브랜드 디자인 전반을 담당해 왔습니다.</p></div></div>
+          <div class="acc" data-reveal style="--d:.05s"><button class="acc__q">팀장으로서 어떤 역할을 하나요?<span class="acc__icon"></span></button><div class="acc__a"><p>답변을 입력하세요.</p></div></div>
+          <div class="acc" data-reveal style="--d:.1s"><button class="acc__q">프로젝트는 보통 어떻게 진행되나요?<span class="acc__icon"></span></button><div class="acc__a"><p>답변을 입력하세요.</p></div></div>
+          <div class="acc" data-reveal style="--d:.15s"><button class="acc__q">개발자 · 마케터와의 협업 방식은?<span class="acc__icon"></span></button><div class="acc__a"><p>답변을 입력하세요.</p></div></div>
+        </div>
+        <div class="faq__col">
+          <div class="acc" data-reveal><button class="acc__q">주로 사용하는 툴은 무엇인가요?<span class="acc__icon"></span></button><div class="acc__a"><p>답변을 입력하세요. Figma, Photoshop, Illustrator, After Effects 등.</p></div></div>
+          <div class="acc" data-reveal style="--d:.05s"><button class="acc__q">가장 자신 있는 분야는?<span class="acc__icon"></span></button><div class="acc__a"><p>답변을 입력하세요.</p></div></div>
+          <div class="acc" data-reveal style="--d:.1s"><button class="acc__q">성과를 어떻게 측정하나요?<span class="acc__icon"></span></button><div class="acc__a"><p>답변을 입력하세요.</p></div></div>
+          <div class="acc" data-reveal style="--d:.15s"><button class="acc__q">이력서는 어디서 받을 수 있나요?<span class="acc__icon"></span></button><div class="acc__a"><p>답변을 입력하세요.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta">
+    <div class="container cta__grid">
+      <div>
+        <span class="eyebrow" data-reveal>Let's work together</span>
+        <h2 class="h-1" data-split style="margin-top:16px">함께할 프로젝트가<br>있으신가요?</h2>
+        <div class="cta__rule" data-reveal></div>
+        <p class="body" data-reveal>프로젝트, 일정, 목표에 대해 간단히 알려주세요. 1~2 영업일 내에 회신드리겠습니다.</p>
+        <a href="contact.html" class="btn btn--dark" data-roll data-arrow data-reveal>Start a project</a>
+      </div>
+      <div class="cta__visual">
+        <svg class="cta__lines" viewBox="0 0 360 480" aria-hidden="true">
+          <circle class="draw" cx="180" cy="300" r="155"/>
+          <line class="draw" x1="180" y1="20" x2="180" y2="480"/>
+          <line class="draw" x1="0" y1="300" x2="360" y2="300"/>
+          <circle class="dot" cx="180" cy="300" r="3"/>
+        </svg>
+        <div class="media cta__img" data-reveal style="--d:.2s"><img src="assets/images/misc/cta.jpg" alt=""></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
