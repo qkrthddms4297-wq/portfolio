@@ -585,6 +585,48 @@ a:hover .arrow--right { transform: translateX(3px); }
 /* =========================================================
    Responsive
    ========================================================= */
+/* =========================================================
+   Theme — Dark (Obsidian main · Cool blue-gray point)
+   켜기: 주소 뒤에 ?theme=dark  /  끄기: ?theme=light
+   Obsidian #151618 · Charcoal Silk #3C4449 · Shadowed Ash #62676B
+   Cool Concrete #8D9295 · Morning Mist #CED3D6 + Point: Cool Blue-Gray
+   ========================================================= */
+[data-theme="dark"] {
+  --bg: #151618;              /* Obsidian — 메인 배경 */
+  --ink: #e8ebee;             /* 제목·주요 텍스트 */
+  --ink-2: #b3b9be;           /* 본문 */
+  --muted: #8d9295;           /* Cool Concrete — 보조 텍스트 */
+  --accent: #c3ced9;          /* Point — 쿨 블루그레이 (면·버튼) */
+  --accent-ink: #9fb0c1;      /* Point — 쿨 블루그레이 (텍스트 강조) */
+  --card: #1e2124;            /* 카드 면 */
+  --media: #2a2e32;
+  --dark: #1c2126;            /* Role 섹션 */
+  --dark-2: #e8ebee;
+  --dark-deep: #0b0c0d;
+  --on-dark: #e8ebee;
+  --line: rgba(206, 211, 214, 0.12);
+  --line-dark: rgba(206, 211, 214, 0.12);
+  --shadow: 0, 0, 0;
+  color-scheme: dark;
+}
+[data-theme="dark"] .btn--dark { background: var(--accent); color: var(--bg); }
+[data-theme="dark"] .btn--dark:hover { background: var(--ink); }
+[data-theme="dark"] .btn--line { border-color: rgba(206,211,214,.3); }
+[data-theme="dark"] .eyebrow--live::before { background: var(--accent); box-shadow: 0 0 0 4px rgba(195,206,217,.18); }
+/* Works — Charcoal Silk 면 위에 Mist / Obsidian 카드 교차 */
+[data-theme="dark"] .works { background: #3c4449; }
+[data-theme="dark"] .works .tab { color: #3c4449; }
+[data-theme="dark"] .work-card__info { background: #ced3d6; color: #151618; }
+[data-theme="dark"] .work-card__cat { color: #5a6573; }
+[data-theme="dark"] .work-card--dark .work-card__info { background: radial-gradient(120% 70% at 30% 40%, #2b323a 0%, #111214 70%); color: var(--on-dark); }
+[data-theme="dark"] .work-card--dark .work-card__cat { color: var(--accent-ink); }
+[data-theme="dark"] .dark::before { background: radial-gradient(50% 60% at 40% 30%, rgba(159,176,193,.16), transparent 70%); }
+[data-theme="dark"] .footer { background: radial-gradient(60% 50% at 50% 0%, #27303a 0%, var(--dark-deep) 70%); }
+[data-theme="dark"] .footer__mark span { background-image: linear-gradient(180deg, #e8ebee 0%, #8d9eb0 55%, rgba(98,103,107,.12) 100%); }
+[data-theme="dark"] .pd__nav a:hover .circle { color: var(--bg); }
+[data-theme="dark"] .acc.is-open, [data-theme="dark"] .acc:hover { background: var(--card); }
+[data-theme="dark"] .media img { filter: brightness(.86) contrast(1.02); }
+
 @media (max-width: 1199.98px) {
   :root { --gutter: 32px; }
   .hero__grid { grid-template-columns: 1fr 1fr; gap: 40px; }
