@@ -587,7 +587,7 @@ a:hover .arrow--right { transform: translateX(3px); }
    ========================================================= */
 /* =========================================================
    Theme — Dark (Obsidian main · Cool blue-gray point)
-   켜기: 주소 뒤에 ?theme=dark  /  끄기: ?theme=light
+   기본 테마. 라이트로 보기: ?theme=light  /  다시 다크: ?theme=dark
    Obsidian #151618 · Charcoal Silk #3C4449 · Shadowed Ash #62676B
    Cool Concrete #8D9295 · Morning Mist #CED3D6 + Point: Cool Blue-Gray
    ========================================================= */

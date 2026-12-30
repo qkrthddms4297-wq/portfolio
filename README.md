@@ -45,6 +45,8 @@ assets/images/    이미지 (현재는 사이즈가 적힌 플레이스홀더)
 2. **이미지**: `assets/images/` 안 파일을 **같은 파일명(.jpg)으로 덮어쓰기** 하면 됩니다. 플레이스홀더에 권장 사이즈가 적혀 있습니다.
    다른 이름/확장자를 쓰려면 HTML 또는 `data.js`의 경로만 바꿔 주세요.
 3. **디자인 토큰**: `css/style.css` 상단 `:root`의 `--bg`, `--ink`, `--accent`, `--serif`, `--sans` 등을 Figma 값으로 바꿉니다.
+   - **테마:** 기본은 다크(`[data-theme="dark"]` 블록, Obsidian 메인 + 쿨 블루그레이 포인트)입니다. 라이트 버전은 주소 뒤에 `?theme=light`를 붙여서 볼 수 있습니다. 다크 색은 `css/style.css`의 `Theme — Dark` 블록에서, 라이트 색은 `:root`에서 바꿉니다.
+   - 다크를 빼고 라이트를 기본으로 되돌리려면, 각 HTML의 `<html ... data-theme="dark">`에서 `data-theme="dark"`를 지우세요.
    폰트를 바꾸면 각 HTML `<head>`의 폰트 `<link>`도 함께 바꿔 주세요.
 4. **프로젝트 추가**: `data.js`의 `projects` 배열에 항목을 추가하면 목록/상세에 자동 반영됩니다. `featured: true`면 홈 Works 카드에 노출됩니다.
 5. **문의 폼**: `contact.html`의 `<form action="">`에 Formspree 등 폼 서비스 주소를 넣으면 실제 전송됩니다. 비워두면 메일 앱(mailto)으로 열립니다.
